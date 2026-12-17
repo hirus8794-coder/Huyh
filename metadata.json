@@ -1,0 +1,6 @@
+{
+  "name": "My Personal Wallet",
+  "description": "පුද්ගලික මුදල් කළමනාකරණ පද්ධතිය — Personal LKR income, expense, and Sri Lankan bank ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
